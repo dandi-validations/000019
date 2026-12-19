@@ -1,0 +1,66 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:39:23,350 [    INFO] Validating 31 files
+2026-12-19 12:39:36,274 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:36,481 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:36,840 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:37,382 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:37,439 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:37,458 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:37,551 [    INFO] [1/31] sub-EC2/sub-EC2_ses-EC2-B15.nwb: 9 issues
+2026-12-19 12:39:37,544 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:37,805 [    INFO] [2/31] sub-EC2/sub-EC2_ses-EC2-B9.nwb: 10 issues
+2026-12-19 12:39:37,876 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:39:38,123 [    INFO] [3/31] sub-EC2/sub-EC2_ses-EC2-B105.nwb: 9 issues
+2026-12-19 12:39:38,663 [    INFO] [4/31] sub-EC2/sub-EC2_ses-EC2-B89.nwb: 10 issues
+2026-12-19 12:39:38,762 [    INFO] [5/31] sub-EC2/sub-EC2_ses-EC2-B76.nwb: 10 issues
+2026-12-19 12:39:38,774 [    INFO] [6/31] sub-EC2/sub-EC2_ses-EC2-B8.nwb: 9 issues
+2026-12-19 12:39:38,938 [    INFO] [7/31] sub-EC9/sub-EC9_ses-EC9-B53.nwb: 10 issues
+2026-12-19 12:39:39,427 [    INFO] [8/31] sub-EC2/sub-EC2_ses-EC2-B1.nwb: 10 issues
+2026-12-19 12:39:41,189 [    INFO] [9/31] sub-EC9/sub-EC9_ses-EC9-B60.nwb: 10 issues
+2026-12-19 12:39:41,385 [    INFO] [10/31] sub-EC9/sub-EC9_ses-EC9-B49.nwb: 3 issues
+2026-12-19 12:39:41,881 [    INFO] [11/31] sub-EC9/sub-EC9_ses-EC9-B39.nwb: 9 issues
+2026-12-19 12:39:42,508 [    INFO] [12/31] sub-EC9/sub-EC9_ses-EC9-B46.nwb: 9 issues
+2026-12-19 12:39:43,197 [    INFO] [13/31] sub-EC9/sub-EC9_ses-EC9-B63.nwb: 10 issues
+2026-12-19 12:39:43,389 [    INFO] [14/31] sub-EC9/sub-EC9_ses-EC9-B15.nwb: 9 issues
+2026-12-19 12:39:43,552 [    INFO] [15/31] sub-GP31/sub-GP31_ses-GP31-B4.nwb: 3 issues
+2026-12-19 12:39:43,611 [    INFO] [16/31] sub-GP31/sub-GP31_ses-GP31-B71.nwb: 3 issues
+2026-12-19 12:39:45,057 [    INFO] [17/31] sub-GP31/sub-GP31_ses-GP31-B2.nwb: 9 issues
+2026-12-19 12:39:45,219 [    INFO] [18/31] sub-GP31/sub-GP31_ses-GP31-B83.nwb: 3 issues
+2026-12-19 12:39:45,429 [    INFO] [19/31] sub-GP31/sub-GP31_ses-GP31-B65.nwb: 3 issues
+2026-12-19 12:39:46,071 [    INFO] [20/31] sub-GP31/sub-GP31_ses-GP31-B69.nwb: 10 issues
+2026-12-19 12:39:46,762 [    INFO] [21/31] sub-GP31/sub-GP31_ses-GP31-B67.nwb: 3 issues
+2026-12-19 12:39:46,980 [    INFO] [22/31] sub-GP31/sub-GP31_ses-GP31-B63.nwb: 10 issues
+2026-12-19 12:39:47,451 [    INFO] [23/31] sub-GP31/sub-GP31_ses-GP31-B9.nwb: 10 issues
+2026-12-19 12:39:47,504 [    INFO] [24/31] sub-GP31/sub-GP31_ses-GP31-B82.nwb: 9 issues
+2026-12-19 12:39:48,852 [    INFO] [25/31] sub-GP31/sub-GP31_ses-GP31-B21.nwb: 3 issues
+2026-12-19 12:39:48,862 [    INFO] [26/31] sub-GP31/sub-GP31_ses-GP31-B6.nwb: 9 issues
+2026-12-19 12:39:49,285 [    INFO] [27/31] sub-GP31/sub-GP31_ses-GP31-B78.nwb: 9 issues
+2026-12-19 12:39:49,506 [    INFO] [28/31] sub-GP31/sub-GP31_ses-GP31-B1.nwb: 3 issues
+2026-12-19 12:39:50,183 [    INFO] [29/31] sub-GP33/sub-GP33_ses-GP33-B1.nwb: 3 issues
+2026-12-19 12:39:50,518 [    INFO] [30/31] sub-GP33/sub-GP33_ses-GP33-B30.nwb: 10 issues
+2026-12-19 12:39:51,298 [    INFO] [31/31] sub-GP33/sub-GP33_ses-GP33-B5.nwb: 11 issues
+2026-12-19 12:39:52,423 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 269
+By severity:
+  ERROR: 195
+  WARNING: 43
+  INFO: 31
+By validator:
+  pynwb: 133
+  nwbinspector: 105
+  dandi: 31
+By standard:
+  NWB: 133
+  N/A: 105
+  DANDI-LAYOUT: 31
+2026-12-19 12:39:52,424 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.39.20Z-4136.log
+2026-12-19 12:39:53,217 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.39.53Z-12619.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
